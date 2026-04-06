@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Gorga Eletroposto - O futuro da mobilidade elétrica. Recarga rápida, inteligente e sustentável para veículos elétricos e híbridos.">
+    <meta name="keywords" content="recarga elétrica, carros elétricos, mobilidade sustentável, estação de recarga">
+    <title>Gorga Eletroposto - O Futuro da Mobilidade Elétrica</title>
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    
+    <!-- Header -->
+    <header id="header" class="header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Logo -->
+                <div class="logo" onclick="scrollToSection('hero')">
+                    <div class="logo-icon">
+                        <i data-lucide="zap"></i>
+                    </div>
+                    <span class="logo-text">Gorga Eletroposto</span>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <nav class="nav-desktop">
+                    <a href="#sobre" onclick="scrollToSection('sobre')">Sobre</a>
+                    <a href="#servicos" onclick="scrollToSection('servicos')">Serviços</a>
+                    <a href="#estrutura" onclick="scrollToSection('estrutura')">Estrutura</a>
+                    <a href="#contato" onclick="scrollToSection('contato')">Contato</a>
+                    <button class="btn-primary" onclick="scrollToSection('em-breve')">Em Breve</button>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+                    <i data-lucide="menu" class="menu-icon"></i>
+                    <i data-lucide="x" class="close-icon" style="display: none;"></i>
+                </button>
+            </div>
+
+            <!-- Mobile Navigation -->
+            <nav class="nav-mobile" id="mobileNav">
+                <a href="#sobre" onclick="scrollToSection('sobre')">Sobre</a>
+                <a href="#servicos" onclick="scrollToSection('servicos')">Serviços</a>
+                <a href="#estrutura" onclick="scrollToSection('estrutura')">Estrutura</a>
+                <a href="#contato" onclick="scrollToSection('contato')">Contato</a>
+                <button class="btn-primary" onclick="scrollToSection('em-breve')">Em Breve</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1768310465625-5824a01fff4c" alt="Estação de recarga elétrica">
+            <div class="hero-overlay"></div>
+        </div>
+
+        <!-- Animated Background -->
+        <div class="hero-animation">
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+        </div>
+
+        <!-- Content -->
+        <div class="container hero-content">
+            <div class="badge">
+                <i data-lucide="zap"></i>
+                <span>Mobilidade Elétrica Inteligente</span>
+            </div>
+
+            <h1 class="hero-title">
+                O futuro da mobilidade elétrica 
+                <span class="gradient-text">começa aqui</span>
+            </h1>
+
+            <p class="hero-subtitle">
+                Recarga elétrica rápida, inteligente e sustentável. 
+                Prepare-se para a revolução da mobilidade verde.
+            </p>
+
+            <div class="hero-cta">
+                <button class="btn-primary btn-large" onclick="scrollToSection('sobre')">
+                    Saiba Mais
+                    <i data-lucide="arrow-right"></i>
+                </button>
+                <button class="btn-outline btn-large" onclick="scrollToSection('em-breve')">
+                    Em Breve
+                </button>
+            </div>
+
+            <div class="hero-stats">
+                <div class="stat-card">
+                    <div class="stat-number">8</div>
+                    <div class="stat-label">Estações de Recarga</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">DC + AC</div>
+                    <div class="stat-label">Tecnologia Dual</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">Energia Limpa</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <div class="scroll-mouse"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sobre" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <!-- Image Side -->
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1589201529153-5297335c1684" alt="Energia limpa e sustentável">
+                </div>
+
+                <!-- Content Side -->
+                <div class="about-content">
+                    <div class="section-badge">Sobre a Gorga Eletroposto</div>
+                    
+                    <h2 class="section-title">
+                        Facilitando a transição para a 
+                        <span class="gradient-text">mobilidade elétrica</span>
+                    </h2>
+
+                    <p class="text-large">
+                        A <strong>Gorga Eletroposto</strong> nasce com a missão de revolucionar a forma como você recarrega seu veículo elétrico. 
+                        Somos uma empresa inovadora, focada em oferecer soluções de recarga inteligente, rápida e sustentável.
+                    </p>
+
+                    <p class="text-large">
+                        Nossa visão é tornar a mobilidade elétrica simples, acessível e conveniente para todos, 
+                        contribuindo para um futuro mais limpo e tecnológico.
+                    </p>
+
+                    <!-- Values -->
+                    <div class="values">
+                        <h3>Nossos Valores</h3>
+                        
+                        <div class="value-item">
+                            <div class="value-icon">
+                                <i data-lucide="leaf"></i>
+                            </div>
+                            <div>
+                                <h4>Sustentabilidade</h4>
+                                <p>Comprometidos com um futuro mais verde e consciente para as próximas gerações.</p>
+                            </div>
+                        </div>
+
+                        <div class="value-item">
+                            <div class="value-icon">
+                                <i data-lucide="target"></i>
+                            </div>
+                            <div>
+                                <h4>Tecnologia</h4>
+                                <p>Equipamentos de última geração para uma recarga rápida, segura e eficiente.</p>
+                            </div>
+                        </div>
+
+                        <div class="value-item">
+                            <div class="value-icon">
+                                <i data-lucide="heart"></i>
+                            </div>
+                            <div>
+                                <h4>Conveniência</h4>
+                                <p>Experiência simples e intuitiva para tornar a mobilidade elétrica acessível a todos.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="servicos" class="services">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="section-header">
+                <div class="section-badge blue">Nossos Serviços</div>
+                
+                <h2 class="section-title">
+                    Soluções de recarga para 
+                    <span class="gradient-text">todas as necessidades</span>
+                </h2>
+
+                <p class="section-description">
+                    Oferecemos dois tipos de recarga para atender diferentes perfis de uso. 
+                    Escolha a opção que melhor se adapta à sua rotina.
+                </p>
+            </div>
+
+            <!-- Service Cards -->
+            <div class="service-grid">
+                <!-- DC Card -->
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1768906730401-596a5156aa11" alt="Recarga Rápida DC">
+                        <div class="service-icon green">
+                            <i data-lucide="zap"></i>
+                        </div>
+                    </div>
+                    <div class="service-content">
+                        <h3>Recarga Rápida (DC)</h3>
+                        <p>Carregamento ultrarrápido com tecnologia DC para você voltar à estrada em minutos.</p>
+                        <ul class="service-features">
+                            <li><span></span>Potência de até 150 kW</li>
+                            <li><span></span>Carga completa em 30-45 minutos</li>
+                            <li><span></span>Ideal para viagens longas</li>
+                            <li><span></span>Compatível com principais marcas</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- AC Card -->
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="https://images.pexels.com/photos/3846205/pexels-photo-3846205.jpeg" alt="Recarga Convencional AC">
+                        <div class="service-icon blue">
+                            <i data-lucide="plug"></i>
+                        </div>
+                    </div>
+                    <div class="service-content">
+                        <h3>Recarga Convencional (AC)</h3>
+                        <p>Carregamento eficiente e econômico com tecnologia AC para o dia a dia.</p>
+                        <ul class="service-features">
+                            <li><span></span>Potência de até 22 kW</li>
+                            <li><span></span>Carga completa em 4-8 horas</li>
+                            <li><span></span>Perfeito para rotina diária</li>
+                            <li><span></span>Maior vida útil da bateria</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Benefits -->
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i data-lucide="clock"></i>
+                    </div>
+                    <div>
+                        <h4>Disponibilidade 24/7</h4>
+                        <p>Nossas estações estão sempre prontas para você, a qualquer hora do dia.</p>
+                    </div>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i data-lucide="shield"></i>
+                    </div>
+                    <div>
+                        <h4>Segurança Garantida</h4>
+                        <p>Tecnologia certificada com proteção contra sobrecarga e curto-circuito.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Info Box -->
+            <div class="info-box">
+                <h3>Qual a diferença entre DC e AC?</h3>
+                <p>
+                    <strong class="green-text">DC (Corrente Contínua):</strong> Carregamento rápido que alimenta diretamente a bateria, 
+                    ideal para quem precisa de carga urgente ou está em viagem.
+                </p>
+                <p>
+                    <strong class="blue-text">AC (Corrente Alternada):</strong> Carregamento mais lento que passa pelo conversor interno do veículo, 
+                    perfeito para cargas noturnas ou durante o expediente de trabalho.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Structure Section -->
+    <section id="estrutura" class="structure">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="section-header">
+                <div class="section-badge green">Infraestrutura e Diferenciais</div>
+                
+                <h2 class="section-title">
+                    Preparados para o 
+                    <span class="gradient-text">futuro da mobilidade</span>
+                </h2>
+
+                <p class="section-description">
+                    Nossa estrutura foi projetada para oferecer a melhor experiência em recarga elétrica, 
+                    combinando tecnologia de ponta com conforto e praticidade.
+                </p>
+            </div>
+
+            <!-- Hero Image -->
+            <div class="structure-hero">
+                <img src="https://images.unsplash.com/photo-1639302610362-4c86747e8680" alt="Estação de recarga moderna">
+                
+                <!-- Overlay Stats -->
+                <div class="structure-stats">
+                    <div class="structure-stat">
+                        <div class="stat-num">8</div>
+                        <div class="stat-txt">Estações</div>
+                    </div>
+                    <div class="structure-stat">
+                        <div class="stat-num">150kW</div>
+                        <div class="stat-txt">Potência Max</div>
+                    </div>
+                    <div class="structure-stat">
+                        <div class="stat-num">24/7</div>
+                        <div class="stat-txt">Disponível</div>
+                    </div>
+                    <div class="structure-stat">
+                        <div class="stat-num">100%</div>
+                        <div class="stat-txt">Renovável</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Features Grid -->
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i data-lucide="battery"></i>
+                    </div>
+                    <h3>8 Estações de Recarga</h3>
+                    <p>Ampla capacidade para atender diversos veículos simultaneamente</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i data-lucide="wifi"></i>
+                    </div>
+                    <h3>Conectividade Total</h3>
+                    <p>Wi-Fi gratuito enquanto você aguarda a recarga do seu veículo</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i data-lucide="smartphone"></i>
+                    </div>
+                    <h3>App Inteligente</h3>
+                    <p>Monitore sua recarga em tempo real direto no seu smartphone</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i data-lucide="map-pin"></i>
+                    </div>
+                    <h3>Localização Estratégica</h3>
+                    <p>Fácil acesso e próximo às principais vias da cidade</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i data-lucide="coffee"></i>
+                    </div>
+                    <h3>Área de Conveniência</h3>
+                    <p>Espaço confortável com comodidades enquanto você aguarda</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i data-lucide="sparkles"></i>
+                    </div>
+                    <h3>Energia 100% Limpa</h3>
+                    <p>Recarga sustentável com fontes renováveis de energia</p>
+                </div>
+            </div>
+
+            <!-- Bottom CTA -->
+            <div class="structure-cta">
+                <h3>Tecnologia de Última Geração</h3>
+                <p>
+                    Nossos equipamentos seguem os mais rigorosos padrões internacionais de segurança e qualidade, 
+                    garantindo uma recarga rápida, eficiente e totalmente segura para seu veículo.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Coming Soon Section -->
+    <section id="em-breve" class="coming-soon">
+        <!-- Background Animation -->
+        <div class="coming-bg">
+            <div class="blob blob-3"></div>
+            <div class="blob blob-4"></div>
+            <div class="blob blob-5"></div>
+        </div>
+
+        <div class="container coming-content">
+            <!-- Icon -->
+            <div class="coming-icon">
+                <i data-lucide="rocket"></i>
+            </div>
+
+            <!-- Title -->
+            <h2 class="coming-title">Estamos Chegando!</h2>
+
+            <p class="coming-subtitle">
+                A revolução da mobilidade elétrica está prestes a começar. 
+                Prepare-se para uma nova era de recarga inteligente e sustentável.
+            </p>
+
+            <!-- Info Cards -->
+            <div class="coming-grid">
+                <div class="coming-card">
+                    <i data-lucide="calendar"></i>
+                    <div class="coming-label">Inauguração</div>
+                    <div class="coming-text">Em breve</div>
+                </div>
+                
+                <div class="coming-card">
+                    <i data-lucide="map-pin"></i>
+                    <div class="coming-label">Localização</div>
+                    <div class="coming-text">Será divulgada em breve</div>
+                </div>
+                
+                <div class="coming-card">
+                    <i data-lucide="bell"></i>
+                    <div class="coming-label">Novidades</div>
+                    <div class="coming-text">Acompanhe nossas redes</div>
+                </div>
+            </div>
+
+            <!-- CTA -->
+            <button class="btn-white btn-large" onclick="scrollToSection('contato')">
+                Entre em Contato
+            </button>
+
+            <!-- Bottom Text -->
+            <div class="coming-footer">
+                <p>
+                    Acompanhe nossas redes sociais para ficar por dentro de todas as novidades e ser o primeiro a saber sobre nossa inauguração!
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contato" class="contact">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="section-header">
+                <div class="section-badge blue">Fale Conosco</div>
+                
+                <h2 class="section-title">
+                    Entre em <span class="gradient-text">contato</span>
+                </h2>
+
+                <p class="section-description">
+                    Estamos ansiosos para ouvir você. Entre em contato para mais informações sobre nossa inauguração e serviços.
+                </p>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <h3>Informações de Contato</h3>
+                    
+                    <div class="contact-items">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i data-lucide="map-pin"></i>
+                            </div>
+                            <div>
+                                <div class="contact-label">Endereço</div>
+                                <div class="contact-value">Av. Exemplo, 123 – Piracicaba/SP</div>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i data-lucide="phone"></i>
+                            </div>
+                            <div>
+                                <div class="contact-label">Telefone</div>
+                                <div class="contact-value">
+                                    <a href="tel:0000000000">(00) 0000-0000</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i data-lucide="mail"></i>
+                            </div>
+                            <div>
+                                <div class="contact-label">E-mail</div>
+                                <div class="contact-value">
+                                    <a href="mailto:contato@gorgaeletroposto.com">contato@gorgaeletroposto.com</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Social Media -->
+                    <div class="social-section">
+                        <h4>Redes Sociais</h4>
+                        <div class="social-links">
+                            <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+                            <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                            <a href="#" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+                            <a href="#" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Business Hours -->
+                    <div class="hours-box">
+                        <h4>Horário de Funcionamento</h4>
+                        <p>
+                            Nossas estações estarão disponíveis <strong>24 horas por dia, 7 dias por semana</strong> após a inauguração.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Map Placeholder -->
+                <div class="contact-map">
+                    <div class="map-placeholder">
+                        <i data-lucide="map-pin"></i>
+                        <h4>Localização em Breve</h4>
+                        <p>O endereço exato será divulgado próximo à inauguração</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <!-- Main Footer Content -->
+            <div class="footer-grid">
+                <!-- Brand Section -->
+                <div class="footer-brand">
+                    <div class="logo">
+                        <div class="logo-icon">
+                            <i data-lucide="zap"></i>
+                        </div>
+                        <span class="logo-text">Gorga Eletroposto</span>
+                    </div>
+                    
+                    <p class="footer-description">
+                        Revolucionando a mobilidade elétrica com recarga rápida, inteligente e sustentável. 
+                        O futuro da energia limpa começa aqui.
+                    </p>
+
+                    <!-- Social Media -->
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-links">
+                    <h3>Links Rápidos</h3>
+                    <ul>
+                        <li><a href="#sobre" onclick="scrollToSection('sobre')">Sobre</a></li>
+                        <li><a href="#servicos" onclick="scrollToSection('servicos')">Serviços</a></li>
+                        <li><a href="#estrutura" onclick="scrollToSection('estrutura')">Estrutura</a></li>
+                        <li><a href="#contato" onclick="scrollToSection('contato')">Contato</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="footer-contact">
+                    <h3>Contato</h3>
+                    <ul>
+                        <li><a href="mailto:contato@gorgaeletroposto.com">contato@gorgaeletroposto.com</a></li>
+                        <li><a href="tel:0000000000">(00) 0000-0000</a></li>
+                        <li>Av. Exemplo, 123</li>
+                        <li>Piracicaba/SP</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> Gorga Eletroposto. Todos os direitos reservados.</p>
+                <div class="footer-legal">
+                    <a href="#">Política de Privacidade</a>
+                    <a href="#">Termos de Uso</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
