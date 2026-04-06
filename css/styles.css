@@ -103,6 +103,7 @@ button {
     font-weight: 700;
     margin-bottom: 1.5rem;
     line-height: 1.2;
+    text-align: center;
 }
 
 .section-description {
@@ -122,6 +123,7 @@ button {
     color: var(--gray-600);
     line-height: 1.7;
     margin-bottom: 1.5rem;
+    text-align: justify;
 }
 
 /* ====================================
@@ -230,7 +232,7 @@ button {
 .logo-text {
     font-size: 1.25rem;
     font-weight: 700;
-    background: linear-gradient(135deg, var(--green-600), var(--blue-600));
+    background: linear-gradient(135deg, var(--gray-700), var(--gray-700));
     -webkit-background-clip: text;
     background-clip: text;
     -webkit-text-fill-color: transparent;
@@ -452,7 +454,7 @@ button {
     animation: bounce 2s infinite;
 }
 
-.scroll-mouse {
+/* .scroll-mouse {
     width: 1.5rem;
     height: 2.5rem;
     border: 2px solid rgba(255, 255, 255, 0.5);
@@ -469,7 +471,7 @@ button {
     height: 0.75rem;
     background: rgba(255, 255, 255, 0.5);
     border-radius: 0.5rem;
-}
+} */
 
 @keyframes bounce {
     0%, 100% { transform: translateX(-50%) translateY(0); }
@@ -676,6 +678,7 @@ button {
 }
 
 .service-content {
+    text-align: center;
     padding: 1.5rem;
 }
 
@@ -705,6 +708,7 @@ button {
     gap: 0.75rem;
     color: var(--gray-700);
     margin-bottom: 0.75rem;
+    justify-content: center;
 }
 
 .service-features li span {
@@ -777,11 +781,13 @@ button {
     font-size: 1.25rem;
     font-weight: 700;
     margin-bottom: 1rem;
+    text-align: center;
 }
 
 .info-box p {
     color: var(--gray-700);
     margin-bottom: 0.75rem;
+    text-align: justify;
 }
 
 .info-box p:last-child {
@@ -904,6 +910,7 @@ button {
     padding: 1.5rem;
     transition: var(--transition);
     cursor: pointer;
+    text-align: justify;
 }
 
 .feature-card:hover {
@@ -1308,6 +1315,7 @@ button {
     margin: 1rem 0 1.5rem;
     max-width: 28rem;
     line-height: 1.7;
+    text-align: justify;
 }
 
 .footer-social {
@@ -1519,4 +1527,11 @@ button {
 
 ::-webkit-scrollbar-thumb:hover {
     background: linear-gradient(180deg, var(--green-600), var(--blue-600));
+}
+
+.footer-social i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
 }
